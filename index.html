@@ -16,7 +16,7 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">App: MCC – Milk Collection (package com.flow.mcc)<br>Last updated: 7 December 2026</p>
+<p class="meta">App: MCC – Milk Collection (package com.flow.mcc)<br>Last updated: 10 December 2026</p>
 
 <p>This Privacy Policy explains how the MCC – Milk Collection mobile app ("the App") handles information. The App is used by milk collection centres to record milk collection, manage farmers and payments, and view reports.</p>
 
@@ -27,6 +27,8 @@
   <li><strong>Business records:</strong> farmer and supplier names and contact details, milk collection entries (quantity, fat and similar readings), rates, payments, balances and reports.</li>
   <li><strong>Usage data:</strong> which screens of the App are opened, when and for how long, and general information about your device (such as device model, Android version, app version, language and approximate country or city based on the network).</li>
   <li><strong>Crash and error data:</strong> when the App crashes or hits an error, a technical report with the error details, the device model, Android version and app version.</li>
+  <li><strong>Face data (face scan):</strong> when a centre uses face scan to find a farmer, the camera picture is turned into face numbers that are used to match the farmer. See section 3.</li>
+  <li><strong>Voice (AI assistant):</strong> when you tap the microphone in the AI assistant, a short recording of your question. See section 3.</li>
 </ul>
 
 <h2>2. Usage and crash data (Google Firebase)</h2>
@@ -38,36 +40,52 @@
   <li>Google keeps this data for a limited time (Analytics data up to 14 months, crash reports up to 90 days) and processes it under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a>.</li>
 </ul>
 
-<h2>3. Where the data is stored</h2>
-<p>The App does not keep a separate database of its own. It connects over a secure internet connection to your centre's own MCC system, and your records are stored in that system's database, which is managed by your centre. A small amount of data, such as your sign-in session, is kept on your device so you stay signed in. Usage and crash data is stored by Google Firebase as described in section 2.</p>
+<h2>3. Camera, face scan and microphone</h2>
+<p>The App asks for camera and microphone permission only when you first open a feature that needs it. You can refuse, or turn the permission off later in your phone's settings. The rest of the App keeps working.</p>
+<ul>
+  <li><strong>Camera (face scan):</strong> used only on the face scan and face register screens, to recognise a farmer who has been registered by the centre. The picture is sent securely to your centre's own MCC system, where it is turned into face numbers. Camera pictures are not kept. For a registered face, only the face numbers and one small reference photo are stored, both encrypted, in your centre's database. Face data is <strong>not</strong> sent to Google Firebase or any other outside service, and it is not used for anything other than finding the farmer.</li>
+  <li><strong>Microphone (AI assistant):</strong> used only while you hold or tap the microphone in the AI assistant. The recording is sent through your centre's MCC system to <strong>Google Gemini</strong>, an AI service from Google, to turn your question into text and to read the answer aloud. The recording is not saved. The text of your question and the answer may be kept in your centre's system as a chat history. To answer, the AI assistant may also send the business figures your question asks about (for example totals for a report) to Google Gemini.</li>
+  <li>The camera and microphone are never used in the background, and they are not used for advertising or tracking.</li>
+</ul>
+<p>Face data is personal data. A centre should register a farmer's face only with that farmer's agreement. A farmer can ask the centre, or us, to delete their face data at any time (see section 8).</p>
 
-<h2>4. How the information is used</h2>
+<h2>4. Where the data is stored</h2>
+<p>The App does not keep a separate database of its own. It connects over a secure internet connection to your centre's own MCC system, and your records are stored in that system's database, which is managed by your centre. A small amount of data, such as your sign-in session, is kept on your device so you stay signed in. Usage and crash data is stored by Google Firebase as described in section 2. Voice questions are processed by Google Gemini as described in section 3.</p>
+
+<h2>5. How the information is used</h2>
 <ul>
   <li>To sign you in and apply your role and permissions.</li>
   <li>To record, show and report milk collection and payment data.</li>
   <li>To create receipts and reports that you choose to print or share.</li>
+  <li>To recognise a registered farmer with face scan.</li>
+  <li>To answer questions you ask the AI assistant by voice.</li>
   <li>To see which features are used and to find and fix crashes and errors.</li>
 </ul>
 
-<h2>5. Sharing</h2>
-<p>We do not sell your data and we do not share it with advertisers. Data is shared only with your milk collection centre's system, with Google Firebase for usage and crash data (section 2), and with other apps only when you choose to share a receipt or report (for example through WhatsApp).</p>
+<h2>6. Sharing</h2>
+<p>We do not sell your data and we do not share it with advertisers. Data is shared only with your milk collection centre's system, with Google Firebase for usage and crash data (section 2), with Google Gemini for AI assistant voice questions (section 3), and with other apps only when you choose to share a receipt or report (for example through WhatsApp).</p>
 
-<h2>6. Security</h2>
-<p>Data is sent over an encrypted (HTTPS) connection. Access is limited by user login and role. No method of storage or transmission is completely secure, but we take reasonable steps to protect your information.</p>
+<h2>7. Security</h2>
+<p>Data is sent over an encrypted (HTTPS) connection. Access is limited by user login and role. Face data is stored encrypted. No method of storage or transmission is completely secure, but we take reasonable steps to protect your information.</p>
 
-<h2>7. Data retention and deletion</h2>
-<p>Records are kept by your milk collection centre for as long as it needs them for its business. Usage and crash data is kept by Google for the limited time given in section 2. To correct or delete your data or account, contact your centre administrator or us using the details below, or see <a href="delete-account.html">how to request account deletion</a>.</p>
+<h2>8. Data retention and deletion</h2>
+<p>Records are kept by your milk collection centre for as long as it needs them for its business. Face data is kept until the face profile or the farmer is removed by the centre, or until deletion is requested. Voice recordings are not kept. Usage and crash data is kept by Google for the limited time given in section 2. To correct or delete your data or account, contact your centre administrator or us using the details below, or see <a href="delete-account.html">how to request account deletion</a>.</p>
 
-<h2>8. Children</h2>
+<h2>9. Children</h2>
 <p>The App is intended for business use by adults and is not directed at children.</p>
 
-<h2>9. Device permissions</h2>
-<p>The App needs internet access to work. It does not use your location, contacts, camera or microphone for tracking.</p>
+<h2>10. Device permissions</h2>
+<ul>
+  <li><strong>Internet:</strong> needed to connect to your centre's MCC system.</li>
+  <li><strong>Camera:</strong> only for face scan and face register (section 3).</li>
+  <li><strong>Microphone:</strong> only for voice questions in the AI assistant (section 3).</li>
+</ul>
+<p>The App does not use your location or contacts, and it does not collect the Android advertising ID.</p>
 
-<h2>10. Changes to this policy</h2>
+<h2>11. Changes to this policy</h2>
 <p>We may update this policy from time to time. The latest version and its date are always shown on this page.</p>
 
-<h2>11. Contact</h2>
+<h2>12. Contact</h2>
 <p>For privacy questions or data requests, contact: <strong>usama.munawar@flowtecz.com</strong></p>
 </main>
 </body>
